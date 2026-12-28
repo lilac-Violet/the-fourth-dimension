@@ -1,13 +1,35 @@
-# The Fourth Dimension — Cosmic Edition
+# ✦ The Fourth Dimension
+### A little expedition beyond the edges of what we know.
 
-An interactive, browser-based journey into the fourth spatial dimension. Explore a rotating tesseract projection, experiment with 4D rotation planes, investigate cross-sections, and test your intuition with a short quiz.
+> *What if the world is not missing a direction… but we are missing the ability to see it?*
 
-## Run locally
-Open `index.html` in a modern browser. No build step, packages, API keys, or server are required. Google Fonts are optional; system fallbacks are included.
+Welcome, curious traveller. Leave your ordinary three-dimensional instincts at the door. This is a tiny observatory for a very strange idea: **a fourth spatial dimension**.
 
-## What is inside
-- Interactive tesseract projection with 16 vertices and 32 edges
-- XW, YW, ZW, and XY rotation controls, drag/touch interaction, pause, and reset
-- A simplified cross-section analogy and three-question quiz
+You cannot point toward it. You cannot step into it. But you can follow its shadows.
 
-The tesseract is a 2D projection of a 4D hypercube, not a literal 4D rendering. The cross-section control is an analogy, not an exact 4D slice.
+## ✧ Enter the experiment
+
+Open **[index.html](./index.html)** in your browser and begin exploring. No installation, no build tools, no mysterious dependencies to summon.
+
+Inside the observatory, you can:
+
+- **Meet the tesseract** — watch a four-dimensional hypercube cast its curious shadow into our familiar 2D screen.
+- **Turn through hidden directions** — experiment with the XW, YW, ZW and XY rotation planes.
+- **Play with a cross-section** — explore an analogy for how a higher-dimensional object might reveal changing slices.
+- **Test your intuition** — take the little dimensionality quiz and see what your brain has picked up along the way.
+
+Drag the shape, try the controls, pause its motion, and let your curiosity do the navigating.
+
+## ☾ A note from the observatory
+
+The tesseract shown here is a **2D perspective projection** of a mathematical 4D hypercube. It is a visual shadow, not a literal view of four-dimensional space. The cross-section experiment is a simplified learning analogy rather than an exact 4D slicing calculation.
+
+The mathematics is real; the visuals are an invitation to imagine.
+
+## ✦ Your mission
+
+Look closely. Change one thing at a time. Ask what the projection is hiding.
+
+And remember: the impossible-looking thing on your screen may simply be a familiar object seen from an unfamiliar direction.
+
+*The fourth dimension is waiting. Happy exploring.* ✧
